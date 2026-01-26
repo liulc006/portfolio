@@ -3,7 +3,6 @@ import { Box, Typography, Button } from "@mui/material";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import EmailIcon from '@mui/icons-material/Email';
-import { Link } from "react-router-dom";
 
 const Footer = () => {
     const currentDate = new Date();
@@ -26,10 +25,10 @@ const Footer = () => {
                 <Box sx={{flexBasis:'1', display:'flex', flexDirection:'column', marginBottom:'1rem'}}>
                     <Typography variant="h2">Follow Me</Typography>
                     <Box sx={{display:'flex', flexDirection:'row', justifyContent:'space-evenly', alignItems:'center'}}>
-                        <Button component={Link} to='https://github.com/liulc006' target='_blank'>
+                        <Button component="a" href='https://github.com/liulc006' target='_blank' rel='noopener noreferrer'>
                             <GitHubIcon />
                         </Button>
-                        <Button component={Link} to='https://www.linkedin.com/in/luca-liu/' target='_blank'>
+                        <Button component="a" href='https://www.linkedin.com/in/luca-liu/' target='_blank' rel='noopener noreferrer'>
                             <LinkedInIcon />
                         </Button>
                         <Button href='mailto:lucaliu96@gmail.com?Subject=Portfolio Inquiry'>

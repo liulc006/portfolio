@@ -31,6 +31,9 @@ const Nav = () => {
                         <Button variant="navigation-button" component={Link} to='/#aboutme'>
                             <Typography variant="navButton">About Me</Typography>
                         </Button>
+                        <Button variant="navigation-button" component={Link} to='/#work-history'>
+                            <Typography variant="navButton">Work History</Typography>
+                        </Button>
                         <Button variant="navigation-button" component={Link} to='/#skills'>
                             <Typography variant="navButton" >Skills</Typography>
                         </Button>
@@ -45,7 +48,7 @@ const Nav = () => {
                     </Box>
                 </Box>
                 {/* Mobile Version */}
-                <Box sx={{display:{xs:'flex', md:'none', position:'absolute', right:'1rem'}}}>
+                <Box sx={{display:{xs:'flex', md:'none'}, position:'absolute', right:'1rem'}}>
                     <Button onClick={(ev)=>{handleMenu(ev)}}>
                         <MenuIcon />
                     </Button>
@@ -63,6 +66,9 @@ const Nav = () => {
                     <Box sx={{display:'flex', flexDirection:'column', height:'100%', justifyContent:'center', alignItems:'center'}}>
                         <Button variant="navigation-button" component={Link} to='/#aboutme' sx={{margin:'1rem'}}>
                             <Typography variant="navButton">About Me</Typography>
+                        </Button>
+                        <Button variant="navigation-button" component={Link} to='/#work-history' sx={{margin:'1rem'}}>
+                            <Typography variant="navButton" >Work History</Typography>
                         </Button>
                         <Button variant="navigation-button" component={Link} to='/#skills' sx={{margin:'1rem'}}>
                             <Typography variant="navButton" >Skills</Typography>
