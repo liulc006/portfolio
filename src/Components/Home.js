@@ -5,34 +5,75 @@ import ProjectCard from "./ProjectCard";
 
 const Home = () => {
     // Skills Info
-    const otherSkills = ['JavaScript','Git','Python', 'RestAPI', 'NumPy', 'Pandas', 'ROS', 'Scikit-Learn', 'PyTorch', 'TensorFlow', 'HTML', 'CSS'];
-    const frontendSkills = ['React.JS', 'Material UI', 'Redux.JS',];
-    const backendSkills = ['Node.JS', 'Express.JS',  'PostgreSQL', 'MongoDB', 'Sequelize', 'Mongoose'];
+    const otherSkills = ['JavaScript', 'TypeScript','Git','Python', 'AWS', 'RestAPI', 'Docker','NumPy', 'Pandas', 'ROS', 'Scikit-Learn', 'PyTorch', 'TensorFlow', 'HTML', 'CSS', 'AI Assisted Development'];
+    const frontendSkills = ['React.JS', 'Next.JS', 'BootStrap', 'Material UI', 'Redux.JS',];
+    const backendSkills = ['Node.JS', 'Express.JS', 'Flask', 'Alembic', 'PostgreSQL', 'MongoDB', 'Sequelize', 'Mongoose'];
     const language = ['Italian', 'Chinese (Mandarin)', 'English'];
 
     //Projects Info
     const projects = [
         {
-            imgUrl:'../static/SWG.png',
+            imgUrl:'/static/Proximity.png',
+            title:'Matrix Industries - Proximity',
+            tags:['JavaScript', 'Python','React.JS', 'Flask','PostgreSQL'],
+            description:'Pet Foodie represents an E-Commerce initiative focused on retailing and evaluating pet food products. Employing PostgreSQL, Express.js, Node.js, and React.js, this project is meticulously crafted. It encompasses sophisticated features, including a secure login/registration system, OAuth integration with GitHub and Google GMAIL, and seamless payment processing through the Stripe API.',
+            url:'https://dashboard-staging.proximity.matrixindustries.com/org/52/map'
+        },    
+        {
+            imgUrl:'/static/Perceptive.png',
+            title:'Matrix Industries - Perceptive',
+            tags:['JavaScript', 'Python','React.JS', 'Flask','PostgreSQL'],
+            description:'Pet Foodie represents an E-Commerce initiative focused on retailing and evaluating pet food products. Employing PostgreSQL, Express.js, Node.js, and React.js, this project is meticulously crafted. It encompasses sophisticated features, including a secure login/registration system, OAuth integration with GitHub and Google GMAIL, and seamless payment processing through the Stripe API.',
+            url:'https://api-dev.perceptive.matrixindustries.com/'
+        },    
+        {
+            imgUrl:'/static/SWG.png',
             title:'Smile With Grace Dental Care',
             tags:['JavaScript', 'React.JS', 'Heroku'],
             description:'Smile With Grace Dental Care, located in Ridgefield Park, NJ, is a newly established dental clinic offering a range of services provided by experienced professionals from esteemed institutions. My role involved designing and developing their online presence to enhance communication with current and potential clients. The website facilitates contact through an email form or direct phone calls for customer inquiries.',
-            url: 'https://swg-dentalcare.onrender.com',
-        },        {
-            imgUrl:'../static/PetFoodie.png',
+            // url: 'https://swg-dentalcare.onrender.com',
+            url: 'https://www.smilewithgracedental.com/',
+        },        
+        {
+            imgUrl:'/static/PetFoodie.png',
             title:'Pet Foodie - ECommerce',
             tags:['JavaScript', 'React.JS', 'PostgreSQL'],
             description:'Pet Foodie represents an E-Commerce initiative focused on retailing and evaluating pet food products. Employing PostgreSQL, Express.js, Node.js, and React.js, this project is meticulously crafted. It encompasses sophisticated features, including a secure login/registration system, OAuth integration with GitHub and Google GMAIL, and seamless payment processing through the Stripe API.',
             github:'https://github.com/liulc006/Pet-Foodie',
-            url:'https://pet-foddie-ecommerce.onrender.com'
-        },        {
-            imgUrl:'../static/Goji.png',
+            // url:'https://pet-foddie-ecommerce.onrender.com'
+        },        
+        {
+            imgUrl:'/static/Goji.png',
             title:'GOJI - Dog Walker Service',
             tags:['JavaScript', 'React.JS', 'MongoDB'],
             description:'Goji, a cutting-edge pet service web application, links pet owners with diverse service providers offering services like dog walking, grooming, and pet day care. Tailored for both pet owners and service providers, the platform features two portals—one for pet owners to find specific services and another for service providers to offer their services part-time or full-time. Developed with the PERN stack, the project includes a Google Maps API to display the general locations of various service providers.',
-            url: 'https://goji-dogwalker-project.onrender.com',
+            // url: 'https://goji-dogwalker-project.onrender.com',
             github:'https://github.com/liulc006/goji-capstone'
         },
+    ]
+
+    //Projects Info
+    const work = [
+        {
+            title:'Matrix Industries Inc',
+            position:'Full-Stack Engineer',
+            description:'At Matrix Industries, I work as a full-stack engineer responsible for designing, building, and maintaining core application features across the stack. I develop backend services and APIs, optimize database queries, and build intuitive frontend interfaces that improve the customer experience. I also handle deployment workflows, automate operational tasks, and ensure our systems remain reliable and performant. My role often involves troubleshooting production issues, improving system scalability, and collaborating closely with cross-functional teams to deliver solutions that support the company’s technical and business goals.',
+            startTime: 'September 2024',
+            endTime: null,
+        },        
+        {
+            title:'Smile With Grace Dental Care',
+            position:'Full-Stack Engineer',
+            description:'During my freelance work, I was hired by small businesses to design and build custom web applications tailored to their specific needs. I worked end-to-end across the stack—gathering requirements, architecting the solution, implementing features, and deploying the final product. My projects often involved creating intuitive user interfaces, building efficient backend services, and setting up databases and hosting environments. I collaborated directly with clients, translating their ideas into functional, reliable software while ensuring the final product aligned with their workflows and business goals.',
+            startTime: 'February 2023',
+            endTime: 'August 2024',
+        },         {
+            title:'Chefman & ChefIQ',
+            position:'Data Testing Engineer',
+            description:'At Chefman, I worked as a Data Testing Engineer responsible for validating data quality, ensuring accuracy across datasets, and supporting the reliability of Chefman’s analytics and backend systems. I designed and executed test plans, built automated scripts in Python to streamline data verification, and used SQL to investigate data inconsistencies and troubleshoot issues. I collaborated closely with data engineers and software developers to identify root causes, improve data pipelines, and strengthen overall data integrity. My work helped ensure that internal teams had access to clean, trustworthy data for reporting and product decisions.',
+            startTime: 'February 2021',
+            endTime: 'November 2022',
+        }, 
     ]
 
     return (
@@ -40,14 +81,14 @@ const Home = () => {
             <Box sx={{minHeight:'50vh', width:'75%', display:'flex', flexDirection:{xs:'column-reverse', md:'row'}, justifyContent:'center', alignItems:'center'}}>
                 <Box sx={{flex:'2',display:'flex', flexDirection:'column', justifyContent:'center', alignItems:'start', height:'100%', paddingLeft:'1rem', margin:'1rem', textAlign:{xs:'center', md:'left'}}}>
                     <Typography variant="h1">Welcome! I'm Luca Liu</Typography>
-                    <Typography variant="h2">Software Development Engineer & Freelancer</Typography>
+                    <Typography variant="h2">Software Engineer</Typography>
                     <Typography variant="body">
                         I am a passionate software engineer driven by the joy of problem-solving and coding. 
                         My focus lies in the dynamic realm of web development, where I thrive on transforming ideas into functional and elegant applications. 
                     </Typography>
                 </Box>
                 <Box sx={{flex:'1', backgroundColor:'secondary.main', display:'flex', justifyContent:'center', alignItems:'center', aspectRatio:'1/1', borderRadius:'100%', margin:'1rem'}}>
-                    <Box component="img" alt="Profile Picture" src="../static/profilepic.jpg" sx={{maxWidth:'90%', padding:'1rem',borderRadius:'100%', aspectRatio:'1/1', objectFit:'contain'}}/>
+                    <Box component="img" alt="Profile Picture" src="/static/profilepic.jpg" sx={{maxWidth:'90%', padding:'1rem',borderRadius:'100%', aspectRatio:'1/1', objectFit:'contain'}}/>
                 </Box>
             </Box>
 
@@ -60,16 +101,63 @@ const Home = () => {
                     {/* Intro for About Me */}
                     <Box sx={{width:'65%', display:'flex',flexDirection:'column', justifyContent:'center'}}>
                         <Typography variant='body' sx={{textAlign:'center', padding:'1rem 0 1rem 0'}}>
-                            Throughout the course of the year, I have acquired a diverse set of skills and tools within the realm of engineering. 
-                            My educational background includes formal training in <strong>Mechanical Engineering</strong>, complemented by professional experience. 
-                            In this discipline, I possess the ability to assess, design, and construct prototypes for products utilizing <strong>CAD</strong> tools, <strong>machinery</strong>, and <strong>electronic components</strong>.
+                            I am a Full-Stack Software Engineer with experience designing, developing, and deploying scalable web applications across both front-end and back-end systems. 
+                            I enjoy building intuitive user interfaces, developing robust APIs, and creating reliable, maintainable software using modern technologies.
                         </Typography>
                         <Typography variant='body' sx={{textAlign:'center', padding:'0 0 1rem 0'}}>
-                            Additionally, my expertise extends into <strong>Software Development Engineering</strong>, where I have garnered technical and practical proficiency. 
-                            Within this domain, I excel in the design, development, and programming of <strong>Full-Stack web applications</strong>, employing a comprehensive array of <strong>Front-End</strong> and <strong>Back-End</strong> tools. 
+                            My educational background in Mechanical Engineering strengthened my critical thinking and problem-solving skills, providing a strong analytical foundation that I apply daily when tackling complex technical challenges in software development.
                         </Typography>
                     </Box>
                 </Box>
+            </Box>
+            
+            {/* Work History */}
+            <Box sx={{display:'flex', flexDirection:'column', width:'100%', justifyContent:'center', alignItems:'center', paddingBottom:'1rem'}}>
+                <Box sx={{display:'flex', flexDirection:'column',justifyContent:'center', alignItems:'center', paddingTop:'1rem', paddingBottom:'1rem'}}>
+                    <Typography id='work-history' variant='h1'>Work History</Typography>
+                        <Box sx={{height:'6px', width:'4rem', backgroundColor:'secondary.main', borderRadius:'5px'}}/>
+                        <Box sx={{width:'65%', display:'flex',flexDirection:'column', justifyContent:'center'}}>
+                            <Typography variant='body' sx={{textAlign:'center', padding:'1rem 0 1rem 0'}}>
+                                I currently work at Matrix Industries as a Full-Stack Engineer, where I design, build, and maintain core application features across the entire stack. 
+                                My work includes developing backend services and APIs, optimizing database performance, and creating intuitive frontend interfaces that enhance the customer experience. 
+                                I also manage deployment workflows, automate operational processes, and help ensure our systems remain reliable, scalable, and performant.
+                            </Typography>
+                        </Box>
+                        <Box sx={{width:'65%', display:'flex',flexDirection:'column', justifyContent:'center'}}>
+                            {/* Previous Job Cards*/}
+                            {work.map((job, idx) => (
+                                <Box
+                                    key={`${job.title}-${idx}`}
+                                    sx={{
+                                        display: 'flex',
+                                        flexDirection: 'column',
+                                        border: 2,
+                                        borderColor: 'secondary.main',
+                                        borderRadius: 2,
+                                        p: 2,
+                                        m: '0.5rem 0',
+                                        width: '100%',
+                                        backgroundColor: 'secondary.lightDark',
+                                        color: 'primary.main',
+                                        boxShadow: '0 4px 10px rgba(0,0,0,0.06)'
+                                    }}
+                                >
+                                    <Box sx={{display:'flex', justifyContent:'space-between', alignItems:'center', gap:2}}>
+                                        <Typography variant='h3'>{job.title}</Typography>
+                                        <Typography variant='navButton' sx={{opacity:0.95}}>{job.position}</Typography>
+                                    </Box>
+                                    <Typography variant='body' sx={{marginTop:'.25rem', color:'text.secondary'}}>{job.startTime} - {job.endTime ? job.endTime : 'Present'}</Typography>
+                                    <Divider sx={{my:1, borderColor:'secondary.main'}} />
+                                    <Typography variant='body' sx={{whiteSpace:'pre-wrap'}}>{job.description}</Typography>
+                                </Box>
+                            ))}
+
+                    </Box>
+                </Box>
+            </Box>
+
+            {/* Education and Skills */}
+            <Box sx={{display:'flex', flexDirection:'column', width:'100%', backgroundColor:"secondary.lightDark", justifyContent:'center', alignItems:'center', paddingBottom:'1rem', paddingTop:'1rem'}}>
                 <Box sx={{display:'flex', flexDirection:{xs:'column',md:'row'}, justifyContent:'center', alignItems:'start', width:'75%'}}>
                     {/* Education */}
                     <Box sx={{width:'100%', display:'flex', flexDirection:'column'}}>
@@ -77,6 +165,7 @@ const Home = () => {
                         <Box sx={{display:'flex', flexDirection:'column', margin:'1rem'}}>
                             <Typography variant='body' fontWeight='600'>Columbia University in the City of New York</Typography>
                             <Typography variant='body'>Master of Science - Mechanical Engineering</Typography>
+                            <Typography variant='body'>Concentration in Robotics and Control</Typography>
                             <Typography variant='body'>December 2020</Typography>
                         </Box>
                         <Box sx={{display:'flex', flexDirection:'column', margin:'1rem'}}>

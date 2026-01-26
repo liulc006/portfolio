@@ -11,24 +11,22 @@ const ScrollToAnchor = () => {
             lastHash.current = location.hash.slice(1);
         };
 
-        if(lastHash.current && document.getElementById(lastHash.current)){
+        const id = lastHash.current;
+        const el = id ? document.getElementById(id) : null;
+
+        if(el){
             setTimeout(()=>{
-                let element = document.getElementById(lastHash.current);
-                let headerOffset = 96;
-                let elementPosition = element.getBoundingClientRect().top;
-                let offsetPosition = document.body.scrollTop + elementPosition - headerOffset;
-            
+                const headerOffset = 96;
+                const elementPosition = el.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop);
+                const offsetPosition = elementPosition - headerOffset;
+
                 window.scrollTo({
                      top: offsetPosition,
                      behavior: "smooth",
-                     block:'start'
                 });
                 lastHash.current = '';
             }, 100);
-        } else{
-            
         }
-
 
     }, [location]);
 

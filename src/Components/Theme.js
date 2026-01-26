@@ -1,4 +1,4 @@
-import { createTheme, sliderClasses } from "@mui/material";
+import { createTheme } from "@mui/material/styles";
 
 const fontLato = ["Lato", "sans-serif"].join(', ');
 
@@ -18,9 +18,7 @@ const Theme = createTheme({
         }
     },
     typography: {
-        fontFamily: {
-          fontFamily: fontLato
-        },
+        fontFamily: fontLato,
         title: {
           fontFamily: fontLato,
           fontWeight: 900,
