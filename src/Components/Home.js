@@ -16,14 +16,14 @@ const Home = () => {
             imgUrl:'/static/Proximity.png',
             title:'Matrix Industries - Proximity',
             tags:['JavaScript', 'Python','React.JS', 'Flask','PostgreSQL'],
-            description:'Pet Foodie represents an E-Commerce initiative focused on retailing and evaluating pet food products. Employing PostgreSQL, Express.js, Node.js, and React.js, this project is meticulously crafted. It encompasses sophisticated features, including a secure login/registration system, OAuth integration with GitHub and Google GMAIL, and seamless payment processing through the Stripe API.',
+            description:'Proximity is a full stack IoT monitoring platform designed to visualize and manage real-time device data. IoT devices leverage AI and machine learning models to detect and categorize events, which are then securely transmitted to the cloud. The backend ingests, processes, and stores this data, making it available to a React-based dashboard for real-time monitoring and insights. The system is built using AWS, Flask, Python, JavaScript, React.js, and PostgreSQL.',
             url:'https://dashboard-staging.proximity.matrixindustries.com/org/52/map'
         },    
         {
             imgUrl:'/static/Perceptive.png',
             title:'Matrix Industries - Perceptive',
             tags:['JavaScript', 'Python','React.JS', 'Flask','PostgreSQL'],
-            description:'Pet Foodie represents an E-Commerce initiative focused on retailing and evaluating pet food products. Employing PostgreSQL, Express.js, Node.js, and React.js, this project is meticulously crafted. It encompasses sophisticated features, including a secure login/registration system, OAuth integration with GitHub and Google GMAIL, and seamless payment processing through the Stripe API.',
+            description:'Perceptive is a full stack health monitoring platform built to visualize and manage data from wearable IoT devices. The dashboard displays real-time user health metrics and device details, including heart rate, heartbeat patterns, calorie tracking, fall detection, and emergency notifications. The wearable device sends data packets to a backend ingestion system, which securely stores and exposes the data through product APIs. A custom API also enables third-party companies to integrate, analyze, and build services on top of user health data. The platform is built using AWS, Flask, Python, JavaScript, React.js, and PostgreSQL.',
             url:'https://api-dev.perceptive.matrixindustries.com/'
         },    
         {
@@ -101,11 +101,11 @@ const Home = () => {
                     {/* Intro for About Me */}
                     <Box sx={{width:'65%', display:'flex',flexDirection:'column', justifyContent:'center'}}>
                         <Typography variant='body' sx={{textAlign:'center', padding:'1rem 0 1rem 0'}}>
-                            I am a Full-Stack Software Engineer with experience designing, developing, and deploying scalable web applications across both front-end and back-end systems. 
+                            I am a <strong>Full-Stack Software Engineer</strong> with experience designing, developing, and deploying scalable web applications across both <strong>front-end and back-end systems</strong>. 
                             I enjoy building intuitive user interfaces, developing robust APIs, and creating reliable, maintainable software using modern technologies.
                         </Typography>
                         <Typography variant='body' sx={{textAlign:'center', padding:'0 0 1rem 0'}}>
-                            My educational background in Mechanical Engineering strengthened my critical thinking and problem-solving skills, providing a strong analytical foundation that I apply daily when tackling complex technical challenges in software development.
+                            My educational background in <strong>Mechanical Engineering</strong> strengthened my critical thinking and problem-solving skills, providing a strong analytical foundation that I apply daily when tackling complex technical challenges in software development.
                         </Typography>
                     </Box>
                 </Box>
@@ -118,8 +118,8 @@ const Home = () => {
                         <Box sx={{height:'6px', width:'4rem', backgroundColor:'secondary.main', borderRadius:'5px'}}/>
                         <Box sx={{width:'65%', display:'flex',flexDirection:'column', justifyContent:'center'}}>
                             <Typography variant='body' sx={{textAlign:'center', padding:'1rem 0 1rem 0'}}>
-                                I currently work at Matrix Industries as a Full-Stack Engineer, where I design, build, and maintain core application features across the entire stack. 
-                                My work includes developing backend services and APIs, optimizing database performance, and creating intuitive frontend interfaces that enhance the customer experience. 
+                                I currently work at <strong>Matrix Industries</strong> as a <strong>Full-Stack Engineer</strong>, where I design, build, and maintain core application features across the entire stack. 
+                                My work includes developing backend services and APIs, optimizing database performance, and creating intuitive front-end interfaces that enhance the customer experience. 
                                 I also manage deployment workflows, automate operational processes, and help ensure our systems remain reliable, scalable, and performant.
                             </Typography>
                         </Box>
