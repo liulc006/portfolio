@@ -13,6 +13,14 @@ const Home = () => {
     //Projects Info
     const projects = [
         {
+            imgUrl:'/static/postcard-project.png',
+            title:'Postcard Generator',
+            tags:['TypeScript', 'Next.JS', 'Gemini API','OpenAI API'],
+            description:'Postcard is a web app that lets users create and share personalized postcards with friends and loved ones. Users can upload their own photos, write custom messages, and even generate thoughtful text instantly using the built-in AI feature.',
+            url:'https://postcard-s4co.onrender.com/',
+            github:'https://github.com/liulc006/postcard'
+        },    
+        {
             imgUrl:'/static/Proximity.png',
             title:'Matrix Industries - Proximity',
             tags:['JavaScript', 'Python','React.JS', 'Flask','PostgreSQL'],
