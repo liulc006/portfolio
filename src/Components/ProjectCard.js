@@ -51,9 +51,9 @@ const ProjectCard = ( props ) => {
                     marginBottom: '0.75rem'
                 }}>{title}</Typography>
                 <Box sx={{display: 'flex', flexDirection: 'row', flexWrap: 'wrap', marginBottom: '1rem'}}>
-                    {tags.map(ele => { return (
-                        <Tag key={[title,ele].join(' ')} name={ele}/>
-                    )})}
+                    {tags.map(ele => (
+                        <Tag key={`${title}|${ele}`} name={ele}/>
+                    ))}
                 </Box>
                 <Typography variant="body" sx={{
                     color: '#475569',

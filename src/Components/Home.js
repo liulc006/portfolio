@@ -214,7 +214,7 @@ const Home = () => {
             </Box>
 
             {/* About Me */}
-            <Box sx={{
+            <Box id="aboutme" sx={{
                 display: 'flex',
                 flexDirection: 'column',
                 padding: '4rem 2rem',
@@ -253,7 +253,7 @@ const Home = () => {
             </Box>
 
             {/* Work History */}
-            <Box sx={{
+            <Box id="work-history" sx={{
                 display: 'flex',
                 flexDirection: 'column',
                 padding: '4rem 2rem',
@@ -273,9 +273,9 @@ const Home = () => {
                         borderRadius: '2px',
                         margin: '0 auto 2rem'
                     }}/>
-                    {work.map((job, idx) => (
+                    {work.map((job) => (
                         <Box
-                            key={`${job.title}-${idx}`}
+                            key={`work-${job.title.toLowerCase().replace(/\s+/g, '-')}`}
                             sx={{
                                 display: 'flex',
                                 flexDirection: 'column',
@@ -321,7 +321,7 @@ const Home = () => {
             </Box>
 
             {/* Education and Skills */}
-            <Box sx={{
+            <Box id="skills" sx={{
                 display: 'flex',
                 flexDirection: 'column',
                 padding: '4rem 2rem',
@@ -388,7 +388,7 @@ const Home = () => {
             </Box>
 
             {/* Projects */}
-            <Box sx={{
+            <Box id="projects" sx={{
                 display: 'flex',
                 flexDirection: 'column',
                 padding: '4rem 2rem',
@@ -417,9 +417,9 @@ const Home = () => {
                     </Typography>
                 </Box>
                 <Box sx={{maxWidth: '1000px', margin: '0 auto', width: '100%'}}>
-                    {projects.map((project, idx) => (
+                    {projects.map((project) => (
                         <ProjectCard
-                            key={project.title}
+                            key={`project-${project.title.toLowerCase().replace(/\s+/g, '-')}`}
                             imgUrl={project.imgUrl}
                             title={project.title}
                             tags={project.tags}
@@ -428,6 +428,102 @@ const Home = () => {
                             github={project.github}
                         />
                     ))}
+                </Box>
+            </Box>
+
+            {/* Contact Me */}
+            <Box id="contactme" sx={{
+                display: 'flex',
+                flexDirection: 'column',
+                padding: '4rem 2rem',
+                backgroundColor: '#ffffff',
+                marginBottom: '4rem'
+            }}>
+                <Box sx={{maxWidth: '800px', margin: '0 auto', textAlign: 'center', width: '100%'}}>
+                    <Typography variant="h2" sx={{
+                        color: '#0f172a',
+                        fontWeight: 700,
+                        marginBottom: '1rem'
+                    }}>Contact Me</Typography>
+                    <Box sx={{
+                        height: '4px',
+                        width: '4rem',
+                        background: 'linear-gradient(90deg, #3b82f6 0%, #1d4ed8 100%)',
+                        borderRadius: '2px',
+                        margin: '0 auto 2rem'
+                    }}/>
+                    <Typography variant="body" sx={{
+                        color: '#475569',
+                        lineHeight: 1.8,
+                        marginBottom: '2rem',
+                        fontSize: '1.05rem'
+                    }}>
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+                    </Typography>
+                    <Box sx={{display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap'}}>
+                        <Button
+                            variant="contained"
+                            component="a"
+                            href="mailto:lucaliu96@gmail.com"
+                            sx={{
+                                backgroundColor: '#3b82f6',
+                                color: 'white',
+                                fontWeight: 600,
+                                padding: '0.85rem 2rem',
+                                borderRadius: '8px',
+                                boxShadow: '0 4px 12px rgba(59, 130, 246, 0.3)',
+                                '&:hover': {
+                                    backgroundColor: '#1d4ed8',
+                                    boxShadow: '0 6px 16px rgba(59, 130, 246, 0.4)',
+                                    transform: 'translateY(-2px)'
+                                }
+                            }}
+                        >
+                            Send Email
+                        </Button>
+                        <Button
+                            variant="outlined"
+                            component="a"
+                            href="https://github.com/liulc006"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            sx={{
+                                borderColor: '#3b82f6',
+                                color: '#3b82f6',
+                                fontWeight: 600,
+                                padding: '0.85rem 2rem',
+                                borderRadius: '8px',
+                                '&:hover': {
+                                    borderColor: '#1d4ed8',
+                                    backgroundColor: 'rgba(59, 130, 246, 0.08)',
+                                    transform: 'translateY(-2px)'
+                                }
+                            }}
+                        >
+                            GitHub
+                        </Button>
+                        <Button
+                            variant="outlined"
+                            component="a"
+                            href="https://linkedin.com/in/liulc"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            sx={{
+                                borderColor: '#3b82f6',
+                                color: '#3b82f6',
+                                fontWeight: 600,
+                                padding: '0.85rem 2rem',
+                                borderRadius: '8px',
+                                '&:hover': {
+                                    borderColor: '#1d4ed8',
+                                    backgroundColor: 'rgba(59, 130, 246, 0.08)',
+                                    transform: 'translateY(-2px)'
+                                }
+                            }}
+                        >
+                            LinkedIn
+                        </Button>
+                    </Box>
                 </Box>
             </Box>
         </Box>

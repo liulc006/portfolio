@@ -5,9 +5,7 @@ import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import EmailIcon from '@mui/icons-material/Email';
 
 const Footer = () => {
-    const currentDate = new Date();
-    const startYear = 2023;
-    const currentYear =  currentDate.getFullYear();
+    const currentYear = new Date().getFullYear();
 
     return (
         <Box id="contactme" sx={{
@@ -117,6 +115,7 @@ const Footer = () => {
                 <IconButton
                     component="a"
                     href="mailto:lucaliu96@gmail.com?Subject=Portfolio Inquiry"
+                    rel="noopener noreferrer"
                     sx={{
                         width: '48px',
                         height: '48px',
@@ -149,11 +148,7 @@ const Footer = () => {
                 <Typography variant="note" sx={{color: '#64748b'}}>
                     Design and developed by Luca Liu
                 </Typography>
-                {startYear === currentYear ?
-                    <Typography variant="note" sx={{color: '#64748b'}}>© 2023 Luca Liu</Typography>
-                :
-                    <Typography variant="note" sx={{color: '#64748b'}}>© 2023 - {currentYear} Luca Liu</Typography>
-                }
+                <Typography variant="note" sx={{color: '#64748b'}}>© 2023 - {currentYear} Luca Liu</Typography>
             </Box>
         </Box>
     );

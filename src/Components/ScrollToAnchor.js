@@ -1,6 +1,9 @@
 import React, { useEffect, useRef} from "react";
 import { useLocation } from "react-router-dom";
 
+const HEADER_HEIGHT = 64; // 4rem (nav height)
+const SCROLL_OFFSET = HEADER_HEIGHT + 32; // extra padding for visual spacing
+
 //Component to scroll to a specific part of the page when an element is clicked
 const ScrollToAnchor = () => {
     const location = useLocation();
@@ -16,9 +19,8 @@ const ScrollToAnchor = () => {
 
         if(el){
             setTimeout(()=>{
-                const headerOffset = 96;
                 const elementPosition = el.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop);
-                const offsetPosition = elementPosition - headerOffset;
+                const offsetPosition = elementPosition - SCROLL_OFFSET;
 
                 window.scrollTo({
                      top: offsetPosition,
