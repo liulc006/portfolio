@@ -110,7 +110,7 @@ const ProjectCard = ( props ) => {
                         }}
                     >
                         <WebIcon sx={{marginRight: '0.5rem'}} />
-                        Live Demo
+                        Visit
                     </Button>
                     : null}
                 </Box>

@@ -5,7 +5,7 @@ import Tag from "./Tag";
 import ProjectCard from "./ProjectCard";
 
 const Home = () => {
-    const otherSkills = ['JavaScript', 'TypeScript','Git','Python', 'AWS', 'RestAPI', 'Docker','NumPy', 'Pandas', 'ROS', 'Scikit-Learn', 'PyTorch', 'TensorFlow', 'HTML', 'CSS', 'AI Assisted Development'];
+    const otherSkills = ['JavaScript', 'TypeScript','Python','Git', 'AWS', 'RESTful API', 'Docker','NumPy', 'Pandas', 'ROS', 'IoT', 'OTA', 'Scikit-Learn', 'PyTorch', 'TensorFlow', 'HTML', 'CSS', 'Terraform', 'CI/CD', 'AI Assisted Development'];
     const frontendSkills = ['React.JS', 'Next.JS', 'BootStrap', 'Material UI', 'Redux.JS',];
     const backendSkills = ['Node.JS', 'Express.JS', 'Flask', 'Alembic', 'PostgreSQL', 'MongoDB', 'Sequelize', 'Mongoose'];
     const language = ['Italian', 'Chinese (Mandarin)', 'English'];
@@ -23,7 +23,7 @@ const Home = () => {
         {
             imgUrl:'/static/Perceptive.png',
             title:'Matrix Industries - Perceptive',
-            tags:['JavaScript', 'Python','React.JS', 'Flask','PostgreSQL', 'AWS', 'Healthcare'],
+            tags:['JavaScript', 'Python','React.JS', 'Flask','PostgreSQL', 'AWS', 'IoT'],
             description:'Health monitoring platform for wearable IoT devices displaying real-time metrics including heart rate, activity tracking, and emergency alerts. Developed custom APIs enabling third-party integrations. System processes and visualizes health data for enterprise healthcare applications.',
             url:'https://api-dev.perceptive.matrixindustries.com/',
             github:'https://github.com/liulc006'
@@ -63,20 +63,20 @@ const Home = () => {
         {
             title:'Matrix Industries Inc',
             position:'Full-Stack Engineer',
-            description:'Designing and building core application features for IoT monitoring platforms. Developing backend services and APIs, optimizing database queries, and creating intuitive frontend interfaces. Managing deployment workflows and automating operational tasks to improve system reliability and scalability.',
+            description:'Full-stack engineer building and maintaining core application features across frontend and backend systems. Developed and optimized APIs, services, and user interfaces while ensuring reliable deployments and system performance. Supported production systems and collaborated cross-functionally to deliver scalable, business-aligned solutions.',
             startTime: 'September 2024',
             endTime: null,
         },
         {
             title:'Smile With Grace Dental Care',
-            position:'Full-Stack Engineer (Freelance)',
-            description:'Designed and built custom web applications for small business clients. Worked end-to-end across the stack—gathering requirements, architecting solutions, implementing features, and deploying products. Created intuitive UIs, efficient backend services, and database systems.',
+            position:'Software Engineer (Freelance)',
+            description:'Designed and built custom web applications for small business clients, owning the full lifecycle from requirements to deployment. Developed intuitive UIs, efficient backend services, and scalable databases for production-ready solutions. Collaborated directly with clients to deliver software aligned with business needs.',
             startTime: 'February 2023',
             endTime: 'August 2024',
         },         {
             title:'Chefman & ChefIQ',
             position:'Data Testing Engineer',
-            description:'Validated data quality and accuracy across analytics systems. Built automated Python scripts for data verification and used SQL to investigate inconsistencies. Collaborated with data engineers to improve pipelines and strengthen data integrity for reporting and product decisions.',
+            description:'Data Testing Engineer at Chefman focused on validating data quality and accuracy across analytics systems. Built Python-based pipelines to automate data validation and generate insights. Partnered with product managers and engineers to improve data pipelines and ensure reliable, decision-ready data.',
             startTime: 'February 2021',
             endTime: 'November 2022',
         },
@@ -136,7 +136,7 @@ const Home = () => {
                             fontSize: '1.1rem'
                         }}>
                             I build scalable web applications and intuitive user interfaces that solve real-world problems.
-                            Currently engineering IoT platforms at Matrix Industries.
+                            Currently engineering IoT platforms and Full-Stack applications at <a href="https://www.matrixindustries.com" target="_blank" rel="noopener noreferrer" style={{color: '#3b82f6', textDecoration: 'none'}}>Matrix Industries</a>.
                         </Typography>
                         <Box sx={{display: 'flex', gap: '1rem', flexWrap: 'wrap'}}>
                             <Button
@@ -220,7 +220,7 @@ const Home = () => {
                 padding: '4rem 2rem',
                 backgroundColor: '#ffffff'
             }}>
-                <Box sx={{maxWidth: '800px', margin: '0 auto', textAlign: 'center'}}>
+                <Box sx={{maxWidth: '800px', margin: '0 auto', textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center', width: '100%'}}>
                     <Typography variant="h2" sx={{
                         color: '#0f172a',
                         fontWeight: 700,
@@ -342,17 +342,17 @@ const Home = () => {
                             marginBottom: '1.5rem'
                         }}>Education</Typography>
                         <Box sx={{display: 'flex', flexDirection: 'column', gap: '1.5rem'}}>
-                            <Box>
+                            <Box sx={{display:'flex', flexDirection: 'column', gap: '0.25rem'}}>
                                 <Typography variant="body" sx={{fontWeight: 700, color: '#0f172a', fontSize: '1.05rem'}}>Columbia University</Typography>
                                 <Typography variant="body" sx={{color: '#475569'}}>M.S. Mechanical Engineering - Robotics and Control</Typography>
                                 <Typography variant="note" sx={{color: '#64748b'}}>December 2020</Typography>
                             </Box>
-                            <Box>
+                            <Box sx={{display:'flex', flexDirection: 'column', gap: '0.25rem'}}>
                                 <Typography variant="body" sx={{fontWeight: 700, color: '#0f172a', fontSize: '1.05rem'}}>Boston University</Typography>
                                 <Typography variant="body" sx={{color: '#475569'}}>B.S. Mechanical Engineering</Typography>
                                 <Typography variant="note" sx={{color: '#64748b'}}>May 2019</Typography>
                             </Box>
-                            <Box>
+                            <Box sx={{display:'flex', flexDirection: 'column', gap: '0.25rem'}}>
                                 <Typography variant="body" sx={{fontWeight: 700, color: '#0f172a', fontSize: '1.05rem'}}>Fullstack Academy</Typography>
                                 <Typography variant="body" sx={{color: '#475569'}}>Software Development Engineering Certificate</Typography>
                                 <Typography variant="note" sx={{color: '#64748b'}}>December 2022</Typography>
@@ -505,7 +505,7 @@ const Home = () => {
                         <Button
                             variant="outlined"
                             component="a"
-                            href="https://linkedin.com/in/liulc"
+                            href="https://www.linkedin.com/in/luca-liu/"
                             target="_blank"
                             rel="noopener noreferrer"
                             sx={{
